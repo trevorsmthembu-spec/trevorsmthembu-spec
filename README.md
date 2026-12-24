@@ -11,9 +11,6 @@ I'm passionate about learning by building practical projects and understanding h
 - **Tools:** Linux, Kali Linux, Git, GitHub, VS Code, Qt, Wireshark, Burp Suite
 - **Interests:** Penetration Testing, Network Security, Web Security and Security Automation
 
-### My Goal
-To develop strong programming and cybersecurity skills and build a career in penetration testing.
-
 <!--
 **trevorsmthembu-spec/trevorsmthembu-spec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
