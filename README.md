@@ -1,4 +1,4 @@
-# Hi, I'm a Computer Science Student 👋
+# Hi, I'm a Computer Science Student
 
 ### Aspiring Penetration Tester | C++ & Python Developer
 
