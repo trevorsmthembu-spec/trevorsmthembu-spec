@@ -6,12 +6,12 @@ I'm a BSc Mathematics and Computer Science student interested in cybersecurity, 
 
 I'm passionate about learning by building practical projects and understanding how technology works.
 
-### 💻 Skills & Technologies
+### Skills & Technologies
 - **Languages:** C++ (Intermediate), Python (Beginner)
 - **Tools:** Linux, Kali Linux, Git, GitHub, VS Code, Qt, Wireshark, Burp Suite
 - **Interests:** Penetration Testing, Network Security, Web Security and Security Automation
 
-### 🎯 My Goal
+### My Goal
 To develop strong programming and cybersecurity skills and build a career in penetration testing.
 
 <!--
